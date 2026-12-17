@@ -50,7 +50,7 @@ npm run build
 
 The production files are created in `dist/`.
 
-## Deploy on Render (Static Site)
+## "Deployed on Vercel (Root Directory: frontend)": (Static Site)
 
 1. Render dashboard: **New + > Static Site**, pick this repository.
 2. **Root Directory:** `frontend`
@@ -65,3 +65,14 @@ The production files are created in `dist/`.
 - Login details are kept in the browser (`localStorage`). Logging out clears them.
 - The free Render backend sleeps when idle, so the first request can take up to a minute.
 - Manager accounts are created by the administrator (set in the backend environment). Registration creates USER accounts.
+
+## Live Links
+
+- **Frontend:** https://slot-booking-management-frontend.vercel.app
+- **Backend API:** https://slot-booking-management-system.onrender.com
+- **Swagger UI:** https://slot-booking-management-system.onrender.com/swagger-ui/index.html
+
+## Repositories
+
+- **Frontend:** https://github.com/Deepak-R-K-12/Slot-Booking-Management-Frontend
+- **Backend:** https://github.com/Deepak-R-K-12/Slot-Booking-Management-System
